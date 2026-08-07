@@ -261,7 +261,7 @@ https://github.com/Jugendra-webkul
 
 ### 💻 Personal GitHub
 
-https://github.com/jkrajpootbdn94
+https://github.com/jugendrakumar
 
 ### 📧 Email
 
