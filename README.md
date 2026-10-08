@@ -87,7 +87,7 @@ I believe in writing clean, maintainable, scalable code while continuously learn
 
 ### Senior Software Developer
 
-📅 **15 March 2022 – Present**
+📅 **15 March 2022 – 03 September 2026**
 
 **Key Responsibilities & Achievements**
 
